@@ -1,59 +1,34 @@
-# Project 01: Active Directory Lab
+# IAM Journey Portfolio
 
-## 1. Project Overview
-This project demonstrates foundational Identity and Access Management (IAM) concepts through a simulated Active Directory environment for Regina Technologies Ltd.
+Welcome to my Identity and Access Management (IAM) learning portfolio.
 
-## 2. Company Information
-- Company: Regina Technologies Ltd.
-- Domain: reginatech.local
-- NetBIOS Name: REGINATECH
+This repository documents my practical cybersecurity training, IAM labs, projects, and technical development.
 
-## 3. Organizational Structure
-Four department Organizational Units (OUs):
-- IT
-- HR
-- Finance
-- Marketing
+## Projects
 
-## 4. Employee Management
-Created 12 employee accounts across the four departments, with each employee placed in the appropriate departmental OU.
+### Project 01 – Active Directory Lab
+**Status:** Completed
 
-## 5. Security Groups
-Created four department security groups:
-- IT_Group
-- HR_Group
-- Finance_Group
-- Marketing_Group
-
-Assigned employees to their corresponding department groups.
-
-## 6. Shared Folder Access
-Practised configuring simulated shared-folder permissions for the four departments.
-
-Intended access model:
-- IT folder → IT_Group
-- HR folder → HR_Group
-- Finance folder → Finance_Group
-- Marketing folder → Marketing_Group
-
-## 7. IAM Concepts Practised
-- Identity lifecycle fundamentals
-- Organizational Units
-- User account administration
+Practised:
+- Active Directory organizational structure
+- Employee account creation
 - Security group management
+- Group membership
 - Role-Based Access Control (RBAC)
 - Least Privilege
-- Shared-folder access management
+- Simulated shared-folder permissions
 
-## 8. Tools Used
-- WinLab Active Directory Simulator
-- GitHub
+[View Project 01](Project-01-Active-Directory-Lab/README.md)
 
-## 9. Lab Limitations
-This project was completed in a browser-based simulator, not a production Windows Server environment. The screenshots document simulated administration activities. Real domain authentication and NTFS permission enforcement were not independently verified.
+## Skills I'm Developing
+- Identity and Access Management
+- Active Directory
+- Keycloak
+- User lifecycle management
+- Access control
+- Linux
+- Python automation
 
-## 10. Evidence
-See the [evidence folder](evidence/) for screenshots of the lab activities.
+## About This Portfolio
+This portfolio demonstrates my practical learning journey toward becoming an Identity and Access Management Analyst.
 
-## 11. Project Status
-Foundational Active Directory simulation completed.
